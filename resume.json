@@ -1,0 +1,509 @@
+{
+  "basics": {
+    "name": "Dmytro Horskyi",
+    "label": "Automation & System Architecture Engineer, TechLead",
+    "picture": "",
+    "email": "dmgorsky@gmail.com",
+    "phone": "+38 (050) 327-3773",
+    "website": "",
+    "summary": "Technical architect and software engineer with 25+ years across multiple domains (telecom, finance, healthcare, enterprise systems). Experience building automated ML platforms. Expert in designing cloud-native systems, data pipelines (Spark, Kafka), distributed infrastructure (Kubernetes), and applied algorithm optimization. Functional programming advocate (Rust/Scala) with deep system-thinking approach. Proven leader: designed product strategies, mentored engineering teams, and established development processes at scale. Strong belief: complex problems have elegant solutions when you combine technical depth with domain understanding.",
+    "location": {
+      "address": "Rive Gauche",
+      "postalCode": "02068",
+      "city": "Kyiv",
+      "countryCode": "UA",
+      "region": ""
+    },
+    "profiles": [
+      {
+        "network": "Teams",
+        "username": "dmgorsky@gmail.com",
+        "url": "https://join.skype.com/invite/lgvBghykBzFC"
+      },
+      {
+        "network": "Telegram",
+        "username": "KorvusMay",
+        "url": "https://telegram.org/KorvusMay"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "GPUFlex: AI/AutoML startup from ResonTech",
+      "position": "Core developer / Technical Architect",
+      "startDate": "2025-10-01",
+      "summary":
+      "Driving the core architectural design and development for a next-gen AutoML solution",
+       "highlights": [
+         "Architected a scalable, distributed system to fully automate model training pipelines, significantly reducing time-to-market for ML models.",
+         "Leveraged cross-industry expertise to align platform capabilities with diverse business use cases, driving product adaptability.",
+         "Optimized and scaled model inference on GPU clusters to ensure high availability and low latency."
+       ]
+    },
+    {
+      "name": "Freelancer: Rust",
+      "url": "https://github.com/dmgorsky?tab=repositories",
+      "position": "Rust Backend developer",
+      "startDate": "2023-10-01",
+      "endDate": "2025-10-01",
+      "summary": "Using Rust as a main language for backend/fullstack",
+      "highlights": [
+        "Architected and delivered high-performance Rust backends for web (Axum+REST / Dioxus+WASM) and mobile (gRPC) applications.",
+        "Built browser extensions (WASM) utilizing Solana SDK and IndexedDB to enhance Web3 user experiences.",
+        "Engineered a codebase analysis CLI tool to improve developer productivity and code quality.",
+        "Streamlined the debugging process by implementing custom decorator macros.",
+        "Contributed to open source projects, driving community innovation.",
+        "Designed the data architecture using SurrealDB for a highly scalable Instagram-like mobile app."
+      ]
+    },
+    {
+      "name": "DXC Luxoft",
+      "url": "https://dxc.com/us/en",
+      "position": "Senior Scala developer",
+      "startDate": "2022-10-26",
+      "endDate": "2023-06-01",
+      "summary": "Outstaffing for Citi Cloud",
+      "highlights": [
+        "Engineered robust Scala backend solutions to support enterprise-scale cloud operations.",
+        "Maintained and optimized critical data pipelines (Apache Storm, Kafka, MongoDB, TibcoEMS) to ensure continuous data availability.",
+        "Led the migration of services to newer Scala versions, improving performance and security.",
+        "Developed custom QA tools to automate testing and increase deployment confidence."
+      ]
+    },
+    {
+      "name": "Kozak Group",
+      "url": "https://kozak-group.com",
+      "position": "Scala developer",
+      "startDate": "2021-11-15",
+      "endDate": "2022-01-15",
+      "summary": "Outstaffing for http://carsleep.eu",
+      "highlights": [
+        "Delivered critical Scala backend features to support business growth.",
+        "Established reliable backup strategies for Cassandra and Elasticsearch to guarantee data integrity.",
+        "Managed Google Cloud services to optimize infrastructure costs and scalability.",
+        "Streamlined the deployment pipeline by building and containerizing C++ programs."
+      ]
+    },
+    {
+      "name": "TEAM International",
+      "url": "https://www.teaminternational.com",
+      "position": "Scala developer",
+      "startDate": "2019-10-28",
+      "endDate": "2021-11-01",
+      "summary": "Mainly was outstaffed for https://diwo.ai",
+      "highlights": [
+        "Accelerated delivery cycles by introducing agile development processes, testing methodologies, and design patterns to the project team.",
+        "Optimized CI/CD and DevOps processes to reduce deployment times and increase reliability.",
+        "Enhanced testing isolation and robustness by proposing and implementing integration testing using Kubernetes namespaces.",
+        "Fostered team growth and technical excellence through continuous mentoring of team members.",
+        "Secured platform access by designing and developing a robust authentication/authorization system using JWT.",
+        "Architected scalable backend microservices using Lagom, gRPC, Akka, and SPARQL."
+      ]
+    },
+    {
+      "name": "Allstars IT",
+      "position": "Scala developer",
+      "url": "https://allstars-it.com/ukraine/",
+      "startDate": "2019-07-01",
+      "endDate": "2019-10-04",
+      "summary": "Designed architecture parts and developed backend for a startup",
+      "highlights": [
+        "Designed and implemented a cloud-native backend and DevOps infrastructure from scratch to accelerate startup launch.",
+        "Drove rapid feature delivery in a small agile team utilizing Kanban methodologies.",
+        "Built a resilient backend architecture using Postgres, Scala, Akka, Swagger, and Kafka.",
+        "Established a scalable and automated deployment environment using Kubernetes, Jenkins-X, Amazon EKS, RDS, SES, and S3."
+      ]
+    },
+    {
+      "name": "Freelancer: Scala",
+      "position": "Backend developer",
+      "url": "https://elvn.com",
+      "startDate": "2019-01-29",
+      "endDate": "2019-03-15",
+      "summary": "Product support for a crypto currency messenger",
+      "highlights": [
+        "Collaborated in a remote agile team to deliver core messaging features using the Actor.im framework.",
+        "Developed scalable backend services for a cryptocurrency messenger leveraging Postgres and Akka.",
+        "Enabled seamless cross-platform communication by supporting the mobile client team with Protocol Buffers integration.",
+        "Automated build and deployment pipelines using Debian packaging and Docker to streamline releases."
+      ]
+    },
+    {
+      "name": "Freelancer: Scala, JS",
+      "position": "Fullstack developer",
+      "url": "http://idmcore.com",
+      "startDate": "2018-05-01",
+      "endDate": "2018-07-01",
+      "summary": "Product startup: eHealth solutions",
+      "highlights": [
+        "Engineered full-stack features for an eHealth startup using Postgres, Akka HTTP, and React.",
+        "Ensured compliance and interoperability by implementing FHIR and HL7 medical data standards.",
+        "Automated infrastructure provisioning with Ansible to improve environment consistency and reduce setup time."
+      ]
+    },
+    {
+      "name": "DataRobot",
+      "position": "Software Engineer",
+      "url": "http://datarobot.com",
+      "startDate": "2017-08-01",
+      "endDate": "2018-01-19",
+      "summary": "Product startup: DataRobot is an automated machine learning platform.",
+      "highlights": [
+        "Engineered high-throughput ETL pipelines and microservices at a category-defining AutoML unicorn to support large-scale dataset processing.",
+        "Delivered robust ETL solutions within the Datasets team utilizing Akka, Spark, Python (aiohttp, pytest), MongoDB, Docker, AWS, and Jenkins.",
+        "Enhanced resource management and data storage capabilities in the Hadoop team by developing on Yarn and MapDB."
+      ]
+    },
+    {
+      "name": "IntroPro / Luxoft",
+      "position": "Senior Java Developer",
+      "url": "https://intropro.com",
+      "startDate": "2013-09-01",
+      "endDate": "2017-07-01",
+      "summary": "Outsourcing: IntroPro (acquired by Luxoft later) is an enterprise development company.",
+      "highlights": [
+        "Delivered complex integration solutions utilizing OSB, BPEL, Web Services, Java, Weblogic SCA, Spring, Hibernate, and JBoss.",
+        "Architected and developed high-performance Big Data backend services using Scala, Spray, Slick, and REST APIs."
+      ]
+    },
+    {
+      "name": "NVision Group",
+      "position": "Oracle Developer",
+      "url": "http://www.nvg.ru",
+      "startDate": "2010-01-01",
+      "endDate": "2013-09-01",
+      "summary": "Consulting: NVision is a systems integrator.",
+      "highlights": [
+        "Executed complex systems integration projects for major telecommunications clients.",
+        "Optimized database performance and developed core business logic using advanced PL/SQL.",
+        "Integrated disparate enterprise systems using Oracle SOA Suite, BPEL, ESB, and WebLogic.",
+        "Implemented standardized integration patterns leveraging Oracle AIA (Applications Integration Architecture)."
+      ]
+    },
+    {
+      "name": "Sitronics IT",
+      "position": "Technical Architect",
+      "url": "https://www.sitronics.com",
+      "startDate": "2008-09-01",
+      "endDate": "2010-09-01",
+      "summary": "Integrations: Sitronics is a systems integrator.",
+      "highlights": [
+        "Project: Telecommunications company",
+        "OeBS ERP customizations development: PL/SQL, Workflow, Reports",
+        "Project: Consumer goods",
+        "ETL Development: PL/SQL, BPEL, ESB, ODI"
+      ]
+    },
+    {
+      "name": "Sitronics IT",
+      "position": "CTO in HRMS",
+      "url": "https://www.sitronics.com",
+      "startDate": "2007-09-01",
+      "endDate": "2008-09-01",
+      "summary": "Research & Development: Internal projects",
+      "highlights": [
+        "Bridged the gap between business requirements and technical execution for enterprise-scale integration projects.",
+        "Defined and executed product strategy to align with business objectives.",
+        "Drove revenue growth through active participation in sales assistance, system audits, and presales activities.",
+        "Led Research & Development initiatives to prototype and adopt emerging technologies.",
+        "Established knowledge management systems and mentored engineering teams to elevate technical capabilities."
+      ]
+    },
+    {
+      "name": "Kvazar-Micro",
+      "position": "OeBS Consultant,  PL/SQL Developer",
+      "url": "http://www.kmcore.com/ru/portfolio/info-communication/",
+      "startDate": "2004-09-01",
+      "endDate": "2007-09-01",
+      "summary": "Consulting and Integrations: Kvazar-Micro is an integrator and hardware manufacturer.",
+      "highlights": [
+        "Project: Telecom (Moscow, Russia)",
+        "Role: OeBS consultant, PL/SQL developer",
+        "Modules: PO, AP, XTR, GL, HR, FA (developer); PAY, ICM (consultant), XML Publisher",
+        "Project: Insurance (Moscow, Russia)",
+        "Role: Developer (Oracle XML Publisher, PL/SQL)",
+        "Project: Bank (Karaganda, Kazakhstan)",
+        "Role: OeBS consultant, developer",
+        "Project: Plant (Moscow, Russia)",
+        "Role: consultant, developer"
+      ]
+    },
+    {
+      "name": "TAS-Komerzbank",
+      "position": "Lead Specialist",
+      "url": "http://www.tascombank.com.ua",
+      "startDate": "2003-09-01",
+      "endDate": "2004-09-01",
+      "summary": "Internal development",
+      "highlights": [
+        "Financial analysis",
+        "CRM requirements design",
+        "Engineered and deployed automation software for factoring, back-office, and accounting departments, significantly reducing manual processing time",
+        "Reports and BSC (balanced scorecards) design and development",
+        "Job descriptions, organizational patterns and process charts"
+      ]
+    },
+    {
+      "name": "BI Consulting",
+      "position": "Head of Applications Department",
+      "url": "http://biconsulting.ws",
+      "startDate": "2000-09-01",
+      "endDate": "2003-09-01",
+      "summary": "Product startup: eCommerce",
+      "highlights": [
+        "Data, processes, object models design",
+        "Javascript AJAX development",
+        "Calendar planning",
+        "Team development",
+        "Structure diagrams design",
+        "Class library development",
+        "GUI design, usability"
+      ]
+    },
+    {
+      "name": "BAT-Prilucky",
+      "position": "Developer",
+      "startDate": "1999-09-01",
+      "endDate": "2000-09-01",
+      "summary": "Business development",
+      "highlights": [
+        "Accounting applications development",
+        "Accounting system support"
+      ]
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "GoIT",
+      "position": "Mentor",
+      "url": "http://goit.ua/",
+      "startDate": "2016-02-01",
+      "endDate": "2016-08-01",
+      "summary": "Java learning courses for beginners",
+      "highlights": [
+        "Participated in learning content development and setup",
+        "Mentored some juniors"
+      ]
+    },
+    {
+      "organization": "Sumy State University",
+      "position": "Mentor",
+      "url": "http://sumdu.edu.ua/ukr/",
+      "startDate": "1997-09-01",
+      "endDate": "1999-09-01",
+      "summary": "Programming olympiad problems solving trainer",
+      "highlights": [
+        "Taught programming olympiads project team"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Sumy State University",
+      "area": "Applied Mathematics",
+      "studyType": "Specialist:",
+      "startDate": "1995-06-01",
+      "endDate": "2000-01-01",
+      "courses": [
+        "ROTC",
+        "Mathematics",
+        "Programming",
+        "Olympiads"
+      ]
+    },
+    {
+      "institution": "Kyiv National Economics University",
+      "area": "Economics",
+      "studyType": "Specialist:",
+      "startDate": "2007-01-01",
+      "endDate": "2008-01-01",
+      "courses": [
+        "enterprise economics"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "summary": "",
+      "awarder": "All-Ukrainian olympiad in programming",
+      "date": "1995-11-01",
+      "title": "3rd place"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Oracle eBusiness Suite Implementation Champion",
+      "issuer": "Oracle"
+    },
+    {
+      "name": "ICP Fundamentals: Agile basics | SCRUM | Kanban",
+      "url": "https://www.scrum.ua/cert_page/ICPI-m7dyes6g/10888?t=1635330648"
+    },
+    {
+      "name": "Agile Team Facilitation (ICP-ATF)",
+      "url": "https://www.scrum.ua/cert_page/IAATF-n8xhlraf/21548?t=1635330730"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Scala",
+      "level": "Advanced",
+      "keywords": [
+        "Akka",
+        "Spark",
+        "Flink",
+        "Typelevel",
+        "ZIO"
+      ]
+    },
+    {
+      "name": "Rust",
+      "level": "Upper-Intermediate",
+      "keywords": [
+        "Axum",
+        "Actix[-web]",
+        "Tonic",
+        "Rayon",
+        "thiserror",
+        "Tokio",
+        "Tracing",
+        "Clap",
+        "Serde"
+      ]
+    },
+    {
+      "name": "Java",
+      "level": "Medium",
+      "keywords": [
+        "JEE",
+        "Oracle",
+        "Web",
+        "Spring",
+        "Microservices"
+      ]
+    },
+    {
+      "name": "Integrations",
+      "level": "Advanced",
+      "keywords": [
+        "BPEL",
+        "ESB",
+        "ETL"
+      ]
+    },
+    {
+      "name": "DevOps",
+      "level": "Medium",
+      "keywords": [
+        "CI/CD",
+        "containers",
+        "build pipelines"
+      ]
+    },
+    {
+      "name": "Cloud native",
+      "level": "Advanced",
+      "keywords": [
+        "Architecture patterns",
+        "Docker",
+        "Kubernetes"
+      ]
+    },
+    {
+      "name": "Web",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Services",
+        "Javascript",
+        "Json-schema"
+      ]
+    },
+    {
+      "name": "CS Algorithms",
+      "level": "Upper-intermediate",
+      "keywords": [
+        "Olympiads",
+        "Optimization methods"
+      ]
+    },
+    {
+      "name": "Databases",
+      "level": "Advanced",
+      "keywords": [
+        "Oracle, [PL/]SQL",
+        "Queries profiling",
+        "NoSQL",
+        "Graph",
+        "Ontology/RDF/SparQL"
+      ]
+    },
+    {
+      "name": "Python",
+      "level": "Beginner",
+      "keywords": [
+        "aiohttp",
+        "pytest"
+      ]
+    },
+    {
+      "name": "Team work",
+      "level": "Master",
+      "keywords": [
+        "git",
+        "agile",
+        "jira",
+        "jenkins"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Ukrainian, Russian",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "English",
+      "fluency": "Enough to communicate"
+    },
+    {
+      "language": "German",
+      "fluency": "Ein Bisschen (~A2)"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Winter",
+      "keywords": [
+        "Snowboarding",
+        "Alps"
+      ]
+    },
+    {
+      "name": "Music",
+      "keywords": [
+        "classical",
+        "electronic",
+        "used to play violin"
+      ]
+    },
+    {
+      "name": "Kids",
+      "keywords": [
+        "mid-grader atm",
+        "learning & development"
+      ]
+    },
+    {
+      "name": "Futurism",
+      "keywords": [
+        "Prediction of human laziness"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "name": "GitHub",
+      "reference": "https://github.com/dmgorsky/"
+    }
+  ]
+}
